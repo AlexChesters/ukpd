@@ -15,11 +15,13 @@ jobs:
         node-version: [22.x, 24.x]
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
       - name: set up node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: ${{ matrix.node-version }}
+      - name: set up npm 10
+        run: npm install --global npm@10
       - name: install dependencies
         run: npm ci
       - name: build code

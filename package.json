@@ -12,9 +12,9 @@
     "npm": "^10"
   },
   "scripts": {
-    "watch": "tsc --project tsconfig.json -w",
+    "watch": "node ./node_modules/typescript-native/bin/tsc --project tsconfig.json -w",
     "prebuild": "rm -rf build/",
-    "build": "tsc --project tsconfig.json",
+    "build": "node ./node_modules/typescript-native/bin/tsc --project tsconfig.json",
     "unit": "NODE_OPTIONS=--experimental-vm-modules jest --config jest.config.js",
     "lint": "eslint src",
     "examples": "sh ci/scripts/run-all-examples.sh",
@@ -38,15 +38,16 @@
     "@types/chai": "^5.2.3",
     "@types/jest": "^30.0.0",
     "@types/ramda": "^0.32.0",
-    "chai": "^6.2.2",
-    "eslint": "^10.10.0",
-    "globals": "^17.12.0",
-    "jest": "^30.5.1",
+    "chai": "^6.3.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "jest": "^30.5.2",
     "jiti": "^2.7.0",
     "ramda": "^0.32.0",
-    "ts-jest": "^29.4.12",
+    "ts-jest": "^29.4.15",
     "ts-node": "^10.9.2",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.70.0"
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "typescript-eslint": "^8.74.0",
+    "typescript-native": "npm:typescript@^7.0.2"
   }
 }
