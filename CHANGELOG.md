@@ -5,6 +5,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [8.1.1] - 2026-12-03
+* Updates dependencies
+
 ## [8.1.0] - 2026-09-15
 * Adds support for retrieving crimes within a street-level custom area
 * Retries rate-limited API requests using the response's `retry_after` value
